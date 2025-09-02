@@ -1,0 +1,29 @@
+# Byte-compiled / caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+venv/
+env/
+.venv/
+.ENV/
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Data files (don’t push large datasets)
+*.csv
+*.xlsx
+*.db
+
+# Output folders
+outputs/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
